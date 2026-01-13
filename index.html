@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Jewelry Recommendation Quiz</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <h1>Find Your Perfect Jewelry</h1>
+  <p>Takes 60 seconds • Curated with care</p>
+  <button onclick="startQuiz()">Take the Quiz</button>
+</section>
+
+<!-- QUIZ -->
+<section id="quiz" class="hidden">
+  <div class="progress">
+    <div id="progressBar"></div>
+  </div>
+
+  <h2 id="question"></h2>
+  <div id="options" class="options"></div>
+
+  <button class="skip" onclick="skipQuestion()">Skip</button>
+</section>
+
+<!-- LOADING -->
+<section id="loading" class="hidden">
+  <h2>✨ Finding your perfect match…</h2>
+  <p>Our experts are curating your picks</p>
+</section>
+
+<!-- RESULTS -->
+<section id="results" class="hidden">
+  <div>
+    <h2>Your Personalized Recommendations</h2>
+    <div class="products"></div>
+  </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
